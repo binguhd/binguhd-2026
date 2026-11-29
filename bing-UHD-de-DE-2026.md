@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert：2026-11-28 05:22:01 UTC
+> Zuletzt aktualisiert：2026-11-29 04:23:26 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-11-29 | Brücken schlagen | Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen (© Roberto Moiola/Sysaworld/Getty Images) | [![Brücken schlagen](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261129_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_DE-DE0389158683_UHD.jpg) |
 | 2026-11-28 | Brücken in die Vergangenheit | Altstadt und Moldau, Prag, Tschechien (© Lara_Uhryn/Getty Images) | [![Brücken in die Vergangenheit](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261128_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_DE-DE9849101774_UHD.jpg) |
 | 2026-11-27 | Streifen in Grau und Gold | Butte bei Sonnenuntergang, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden) | [![Streifen in Grau und Gold](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261127_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_DE-DE8985806432_UHD.jpg) |
 | 2026-11-26 | Wo Regenbogen fallen | Rainbow Falls am Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images) | [![Wo Regenbogen fallen](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261126_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.RFHilo_DE-DE3182652312_UHD.jpg) |
