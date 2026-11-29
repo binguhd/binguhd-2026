@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新：2026-11-28 05:34:03 UTC
+> 最后更新：2026-11-29 04:35:57 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-11-29 | 掠过海面 | 俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images) | [![掠过海面](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261129_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg) |
 | 2026-11-28 | 跨越时光的桥梁 | 捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images) | [![跨越时光的桥梁](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261128_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg) |
 | 2026-11-27 | 灰金交织的峡谷 | 夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国 (© Jeff Foott/Minden) | [![灰金交织的峡谷](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261127_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg) |
 | 2026-11-26 | 彩虹落下的地方 | 怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images) | [![彩虹落下的地方](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261126_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_UHD.jpg) |
