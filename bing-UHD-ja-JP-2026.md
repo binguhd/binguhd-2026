@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-11-28 05:32:27 UTC
+> 最終更新：2026-11-29 04:33:56 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-11-29 | 海を渡る一本の橋 | 上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images) | [![海を渡る一本の橋](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261129_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg) |
 | 2026-11-28 | 歴史をつなぐ橋 | 旧市街とヴルタヴァ川、プラハ、チェコ (© Lara_Uhryn/Getty Images) | [![歴史をつなぐ橋](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261128_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_UHD.jpg) |
 | 2026-11-27 | 灰色と黄金色が織りなす風景 | 夕暮れの岩山、フェイス・キャニオン、パウエル湖、ユタ州、アメリカ (© Jeff Foott/Minden) | [![灰色と黄金色が織りなす風景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261127_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_JA-JP4501981808_UHD.jpg) |
 | 2026-11-26 | 虹が舞い降りる滝 | ワイルク川のレインボー・フォールズ、ヒロ、ハワイ州、アメリカ (© Peter Unger/Getty Images) | [![虹が舞い降りる滝](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261126_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.RFHilo_JA-JP7653681991_UHD.jpg) |
