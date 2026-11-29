@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated：2026-11-28 05:26:37 UTC
+> Last updated：2026-11-29 04:28:15 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-11-29 | Skimming the sea | Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images) | [![Skimming the sea](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261129_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918_UHD.jpg) |
 | 2026-11-28 | Bridges through time | Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images) | [![Bridges through time](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261128_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-IN7319350687_UHD.jpg) |
 | 2026-11-27 | Ribbons of grey and gold | Butte at sunset, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden) | [![Ribbons of grey and gold](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261127_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-IN7727815834_UHD.jpg) |
 | 2026-11-26 | Where rainbows fall | Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images) | [![Where rainbows fall](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261126_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.RFHilo_EN-IN3818497787_UHD.jpg) |
