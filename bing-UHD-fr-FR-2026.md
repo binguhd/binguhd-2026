@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour：2026-11-29 04:31:03 UTC
+> Dernière mise à jour：2026-11-30 05:03:36 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-11-30 | Géologie en mouvement | Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images) | [![Géologie en mouvement](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261130_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg) |
 | 2026-11-29 | Effleurant la mer | Pont de Sommarøy vue du ciel, Tromso, Norvège (© Roberto Moiola/Sysaworld/Getty Images) | [![Effleurant la mer](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261129_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg) |
 | 2026-11-28 | De pont en pont | Vieille ville et rivière Vltava, Prague, Tchéquie (© Lara_Uhryn/Getty Images) | [![De pont en pont](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261128_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_FR-FR4286783845_UHD.jpg) |
 | 2026-11-27 | Rubans gris et or | Coucher du soleil sur Face Canyon, Lac Powell, Utah, États-Unis (© Jeff Foott/Minden) | [![Rubans gris et or](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261127_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_FR-FR9763207069_UHD.jpg) |
