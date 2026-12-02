@@ -1,9 +1,11 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated：2026-12-01 12:54:09 UTC
+> Last updated：2026-12-02 19:03:09 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-03 | Rooted in history | Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures) | [![Rooted in history](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261203_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-IN3320512938_UHD.jpg) |
+| 2026-12-02 | Dawn over Valletta | The historic city of Valletta, Malta (© RudyBalasko/Getty Images) | [![Dawn over Valletta](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261202_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-IN8479375270_UHD.jpg) |
 | 2026-12-01 | Home of the emperors | Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library) | [![Home of the emperors](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261201_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-IN7975920153_UHD.jpg) |
 | 2026-11-30 | Skye's sliding landscape | The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images) | [![Skye's sliding landscape](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261130_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-IN7608776732_UHD.jpg) |
 | 2026-11-29 | Skimming the sea | Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images) | [![Skimming the sea](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261129_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918_UHD.jpg) |
