@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour：2026-12-01 12:57:17 UTC
+> Dernière mise à jour：2026-12-02 19:23:21 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-02 | L'aube sur La Valette | Cité historique de la Valette, Malte (© RudyBalasko/Getty Images) | [![L'aube sur La Valette](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261202_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_UHD.jpg) |
 | 2026-12-01 | Le royaume des empereurs | Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library) | [![Le royaume des empereurs](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261201_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg) |
 | 2026-11-30 | Géologie en mouvement | Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images) | [![Géologie en mouvement](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261130_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg) |
 | 2026-11-29 | Effleurant la mer | Pont de Sommarøy vue du ciel, Tromso, Norvège (© Roberto Moiola/Sysaworld/Getty Images) | [![Effleurant la mer](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261129_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg) |
