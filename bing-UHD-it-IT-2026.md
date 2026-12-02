@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento：2026-12-01 12:59:05 UTC
+> Ultimo aggiornamento：2026-12-02 19:24:41 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-02 | La Valletta al risveglio | La Valletta, città storica, Malta (© RudyBalasko/Getty Images) | [![La Valletta al risveglio](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261202_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_UHD.jpg) |
 | 2026-12-01 | La casa degli imperatori | Pinguini Imperatore, Terra della Regina Maud, Antartide (© Stefan Christmann/Nature Picture Library) | [![La casa degli imperatori](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261201_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_IT-IT6418038587_UHD.jpg) |
 | 2026-11-30 | Dove la terra si muove | Quiraing, Trotternish, isola di Skye, Scozia (© Matt Anderson Photography/Getty Images) | [![Dove la terra si muove](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261130_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_IT-IT5756435802_UHD.jpg) |
 | 2026-11-29 | A un soffio dal mare | Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia (© Roberto Moiola/Sysaworld/Getty Images) | [![A un soffio dal mare](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261129_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_IT-IT5156841920_UHD.jpg) |
