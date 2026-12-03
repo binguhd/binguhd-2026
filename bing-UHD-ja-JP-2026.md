@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-02 19:26:50 UTC
+> 最終更新：2026-12-03 22:52:23 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-04 | 野生で生き続けるために | チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library) | [![野生で生き続けるために](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261204_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg) |
 | 2026-12-03 | 歴史に根を張る木 | アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures) | [![歴史に根を張る木](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261203_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg) |
 | 2026-12-02 | 朝日に染まるバレッタ | 歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images) | [![朝日に染まるバレッタ](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261202_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg) |
 | 2026-12-01 | 氷の大地に暮らす皇帝たち | コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library) | [![氷の大地に暮らす皇帝たち](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261201_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg) |
