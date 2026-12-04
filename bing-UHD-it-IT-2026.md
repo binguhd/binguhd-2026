@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento：2026-12-03 22:50:14 UTC
+> Ultimo aggiornamento：2026-12-04 12:04:49 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-04 | Macchie indelebili nella savana | Un ghepardo col suo cucciolo, Samburu, Kenya (© Andy Rouse/Nature Picture Library) | [![Macchie indelebili nella savana](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261204_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_UHD.jpg) |
 | 2026-12-03 | Radici nel passato | Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures) | [![Radici nel passato](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261203_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_IT-IT7386722000_UHD.jpg) |
 | 2026-12-02 | La Valletta al risveglio | La Valletta, città storica, Malta (© RudyBalasko/Getty Images) | [![La Valletta al risveglio](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261202_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_UHD.jpg) |
 | 2026-12-01 | La casa degli imperatori | Pinguini Imperatore, Terra della Regina Maud, Antartide (© Stefan Christmann/Nature Picture Library) | [![La casa degli imperatori](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261201_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_IT-IT6418038587_UHD.jpg) |
