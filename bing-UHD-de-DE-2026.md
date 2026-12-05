@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert：2026-12-04 11:55:36 UTC
+> Zuletzt aktualisiert：2026-12-05 05:00:30 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-05 | Leben am Wasser | Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images) | [![Leben am Wasser](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261205_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_DE-DE2071542938_UHD.jpg) |
 | 2026-12-04 | Schnell wie der Blitz | Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library) | [![Schnell wie der Blitz](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261204_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg) |
 | 2026-12-03 | In der Geschichte verwurzelt | Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures) | [![In der Geschichte verwurzelt](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261203_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg) |
 | 2026-12-02 | Morgendämmerung über Valletta | Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images) | [![Morgendämmerung über Valletta](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261202_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg) |
