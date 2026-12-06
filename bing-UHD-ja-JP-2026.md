@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-05 05:10:38 UTC
+> 最終更新：2026-12-06 04:52:26 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-06 | おとぎ話のような絶景 | ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images) | [![おとぎ話のような絶景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261206_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg) |
 | 2026-12-05 | 水辺に息づく命 | ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images) | [![水辺に息づく命](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261205_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg) |
 | 2026-12-04 | 野生で生き続けるために | チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library) | [![野生で生き続けるために](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261204_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg) |
 | 2026-12-03 | 歴史に根を張る木 | アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures) | [![歴史に根を張る木](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261203_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg) |
