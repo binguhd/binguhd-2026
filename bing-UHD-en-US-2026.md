@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated：2026-12-05 05:06:41 UTC
+> Last updated：2026-12-06 04:48:06 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-06 | Life along the water's edge | Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images) | [![Life along the water's edge](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261206_320_en-US.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg) |
 | 2026-12-05 | A lasting spot in the wild | Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library) | [![A lasting spot in the wild](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261205_320_en-US.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg) |
 | 2026-12-04 | Rooted in history | Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures) | [![Rooted in history](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261204_320_en-US.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) |
 | 2026-12-03 | Dawn over Valletta | The historic city of Valletta, Malta (© RudyBalasko/Getty Images) | [![Dawn over Valletta](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261203_320_en-US.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) |
