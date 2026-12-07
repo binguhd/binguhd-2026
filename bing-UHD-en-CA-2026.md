@@ -1,9 +1,11 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated：2026-12-06 04:43:12 UTC
+> Last updated：2026-12-07 05:00:40 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-08 | Beauty in Banff | Moraine Lake, Banff National Park (© sara_winter/Getty Images) | [![Beauty in Banff](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261208_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920_UHD.jpg) |
+| 2026-12-07 | Storybook panorama | Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images) | [![Storybook panorama](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261207_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_UHD.jpg) |
 | 2026-12-06 | Life along the water's edge | Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images) | [![Life along the water's edge](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261206_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-CA0289941743_UHD.jpg) |
 | 2026-12-05 | A lasting spot in the wild | Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library) | [![A lasting spot in the wild](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261205_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_EN-CA0189833149_UHD.jpg) |
 | 2026-12-04 | Rooted in history | Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures) | [![Rooted in history](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261204_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-CA9767595945_UHD.jpg) |
