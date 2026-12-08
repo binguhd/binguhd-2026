@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-07 05:12:11 UTC
+> 最終更新：2026-12-08 09:07:10 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-08 | 夜空に舞うオーロラ | オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images) | [![夜空に舞うオーロラ](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261208_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg) |
 | 2026-12-07 | バンフが誇る絶景 | モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images) | [![バンフが誇る絶景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261207_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg) |
 | 2026-12-06 | おとぎ話のような絶景 | ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images) | [![おとぎ話のような絶景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261206_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg) |
 | 2026-12-05 | 水辺に息づく命 | ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images) | [![水辺に息づく命](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261205_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg) |
