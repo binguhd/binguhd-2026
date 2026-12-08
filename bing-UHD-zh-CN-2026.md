@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新：2026-12-07 05:13:54 UTC
+> 最后更新：2026-12-08 09:08:57 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-08 | 北极光之舞 | 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images) | [![北极光之舞](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261208_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg) |
 | 2026-12-07 | 冬日的静谧雪境 | 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock) | [![冬日的静谧雪境](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261207_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg) |
 | 2026-12-06 | 童话般的全景 | 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images) | [![童话般的全景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261206_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg) |
 | 2026-12-05 | 水岸边的生命 | 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images) | [![水岸边的生命](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261205_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg) |
